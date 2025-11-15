@@ -1,0 +1,12 @@
+{% extends 'app/base.html' %}
+{% load static %}
+{% block content %}
+    <div>
+        <h2><a href="">{{post.title}}</a></h2>
+        <br>
+        <p>{{post.body}}</p>
+    </div>
+    <br>
+    <a href="{% url 'blog_update' post.pk %}">+ Edit Post</a>
+    <a href="{% url 'blog_delete' post.pk %}">- Delete Post</a>
+{% endblock %}
